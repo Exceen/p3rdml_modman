@@ -18,6 +18,8 @@ buttons.interval(10, 10)
 function clear_files () --> nil
     files.delete(media_unit..modloader_root.."/FILES/")
     files.mkdir(media_unit..modloader_root.."/FILES/")
+    files.delete(media_unit..modloader_root.."/MODS/")
+    files.mkdir(media_unit..modloader_root.."/MODS/")
 end
 
 function copy_file (mod, origin, dest) --> nil
